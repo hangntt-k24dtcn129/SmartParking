@@ -1,0 +1,8 @@
+out/
+data/
+*.class
+.idea/
+.vscode/
+.claude/
+# Thư viện ngoài: run.bat / run.sh / Dockerfile tự tải từ Maven Central
+lib/*.jar
