@@ -33,7 +33,7 @@ sh run.sh
 
 Sau đó mở trình duyệt: **http://localhost:8080**
 
-- Lần chạy đầu, hệ thống tự tạo file `data/smartparking.db` và nạp dữ liệu mẫu.
+- Lần chạy đầu, `run.bat` / `run.sh` tự tải thư viện `lib/sqlite-jdbc-3.49.1.0.jar` từ Maven Central nếu chưa có (kho GitHub không chứa file .jar; bản ZIP nộp bài đã kèm sẵn), sau đó tự tạo file `data/smartparking.db` và nạp dữ liệu mẫu.
 - **Làm lại dữ liệu mẫu:** dừng chương trình (Ctrl + C), xóa file `data/smartparking.db`, rồi chạy lại.
 - **Đổi cổng:** đặt biến môi trường `PORT` (vd `set PORT=9090` trước khi chạy `run.bat`).
 - **CSDL từ phiên bản trước** (chưa có cảm biến) được tự nâng cấp khi khởi động, không cần xóa.
@@ -62,7 +62,7 @@ Cảm biến không gửi tín hiệu quá 3 phút sẽ bị đánh dấu mất 
 
 ### Mở bằng IDE (IntelliJ / Eclipse / NetBeans / VS Code)
 1. Mở thư mục dự án, đánh dấu `src/main/java` là *Source Root*.
-2. Thêm `lib/sqlite-jdbc-3.49.1.0.jar` vào *Libraries / Classpath*.
+2. Thêm `lib/sqlite-jdbc-3.49.1.0.jar` vào *Libraries / Classpath* (nếu chưa có, chạy `run.bat` một lần hoặc tải tại https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.49.1.0/sqlite-jdbc-3.49.1.0.jar).
 3. Chạy class `com.smartparking.App` với *Working directory* = thư mục dự án.
 
 ---
