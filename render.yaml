@@ -1,0 +1,7 @@
+# Cấu hình triển khai lên Render.com (gói Free) - Render tự đọc file này khi tạo "Blueprint"
+services:
+  - type: web
+    name: smartparking
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/pricing

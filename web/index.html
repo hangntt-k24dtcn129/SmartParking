@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartParking – Bãi đỗ xe thông minh</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/availability"><span class="logo">P</span> SmartParking</a>
+    <button class="menu-toggle" data-action="toggle-menu" aria-label="Mở menu">☰</button>
+    <nav id="nav" class="nav"></nav>
+    <div id="userbox" class="userbox"></div>
+  </header>
+
+  <main id="view" class="container">
+    <p class="muted">Đang tải...</p>
+  </main>
+
+  <footer class="footer">
+    SmartParking · Đề tài tham khảo môn Lập trình hướng đối tượng · Java + SQLite + HTML/CSS/JS
+  </footer>
+
+  <dialog id="modal">
+    <div class="modal-head">
+      <h3 id="modal-title"></h3>
+      <button class="icon-btn" data-action="close-modal" aria-label="Đóng">✕</button>
+    </div>
+    <div id="modal-body"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
